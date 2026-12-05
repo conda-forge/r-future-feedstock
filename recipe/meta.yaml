@@ -1,4 +1,4 @@
-{% set version = "1.82.0" %}
+{% set version = "1.83.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/future_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/future/future_{{ version }}.tar.gz
-  sha256: 30a6eeb5289f70f81f86eb2d379caba5cf36604299e689907d92710c45f7e946
+  sha256: 88e6562d9905266eaecda60b7f1360f0cb58e18cfd85042d68ea7f4d4633bb16
 
 build:
   number: 0

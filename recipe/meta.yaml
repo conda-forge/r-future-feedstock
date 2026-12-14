@@ -3,7 +3,7 @@
 
 package:
   name: r-future
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 88e6562d9905266eaecda60b7f1360f0cb58e18cfd85042d68ea7f4d4633bb16
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
